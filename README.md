@@ -1,3 +1,1 @@
-# AoC
-# AoC
-# AoC
+# Advent of Code!
